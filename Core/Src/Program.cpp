@@ -18,8 +18,8 @@
 #include "cmsis_os.h"
 
 // Network the WiFi module joins on startup.
-static const char *WifiSsid = "RedmiLuca";
-static const char *WifiPassword = "internet";
+static const char *WifiSsid = "YOUR_WIFI_SSID";
+static const char *WifiPassword = "YOUR_WIFI_PASSWORD";
 
 // API every finished measurement is posted to. The endpoints hang from this
 // root, and the client is the only thing that knows which ones they are.
@@ -27,8 +27,8 @@ static const char *ApiBaseUrl = "https://dev-heart-rate-sensor-api.pickcup.com.a
 
 // Account the session is opened with. These are placeholders: replace them
 // with the credentials of the device before flashing it.
-static const char *ApiEmail = "lrimondini@frba.utn.edu.ar";
-static const char *ApiPassword = "Digitales2026!";
+static const char *ApiEmail = "YOUR_API_EMAIL";
+static const char *ApiPassword = "YOUR_API_PASSWORD!";
 
 // Baudrate the AT firmware of the module is configured at.
 static constexpr uint32_t EspBaudrate = 115200;
