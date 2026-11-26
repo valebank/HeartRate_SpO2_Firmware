@@ -1,0 +1,65 @@
+# Build directories
+Debug/
+Release/
+build/
+*.o
+*.a
+*.so
+*.exe
+*.out
+
+# Object and archive files
+*.obj
+*.lib
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE and editor files
+.vscode/
+.idea/
+*.launch
+*.swp
+*.swo
+*~
+
+# STM32CubeIDE
+.metadata/
+RemoteSystemsTempFiles/
+*.iex64
+
+# Compiler and linker outputs
+*.cyclo
+*.d
+*.su
+*.list
+*.lst
+objects.mk
+sources.mk
+makefile
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.temp
+*~
+*.orig
+
+# OS-specific
+.DS_Store
+Thumbs.db
+*.bat
+
+# Dependencies (if applicable)
+*.a
+*.lib
+build_log.txt
+
+# VS Code workspace settings
+.vscode/settings.json
+.vscode/launch.json
+
+# Misc
+*.log
+*.trace
