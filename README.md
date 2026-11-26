@@ -86,4 +86,5 @@ C, C++ · FreeRTOS (CMSIS-RTOS v2) · STM32F446RE (ARM Cortex-M4) · STM32CubeID
  [Valeria Bank](https://www.linkedin.com/in/valeria-bank-324197200/)
  [Luca Rimondini](https://www.linkedin.com/in/luca-rimondini-0b70a01b7/)
  [Candelaria Binetti](https://www.linkedin.com/in/candelaria-binetti-8143a8213/)
+ [Camila López](https://www.linkedin.com/in/camila-l%C3%B3pez-519ab7218/)
  [Milagros Belén Rojas](https://www.linkedin.com/in/milagrosbelenrojas/)
